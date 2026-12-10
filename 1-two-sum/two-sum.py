@@ -9,9 +9,5 @@ class Solution:
                 return [hashmap[complement], i]
 
             hashmap[nums[i]] = i
-        """
-        :type nums: List[int]
-        :type target: int
-        :rtype: List[int]
-        """
+
         

@@ -1,14 +1,12 @@
+
 class Solution:
     def containsDuplicate(self, nums):
-        nums.sort()
+        seen = set()
 
-        for i in range(len(nums) - 1):
-            if nums[i] == nums[i + 1]:
+        for num in nums:
+            if num in seen:
                 return True
 
+            seen.add(num)
+
         return False
-        """
-        :type nums: List[int]
-        :rtype: bool
-        """
-        
